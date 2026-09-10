@@ -41,6 +41,28 @@ underneath it to generate context from. Intent/Shape/Proof is an attempt at
 naming that underlying skill directly, as something practiced on its own
 rather than always mediated through an AI-generated spec sheet.
 
+## Not Just a First-Pass Tool
+
+Nothing about Intent/Shape/Proof is scoped to a first pass. The three-part
+shape is a standard for clarity and precision, not a one-time onboarding
+step — the same structure applies to adding a feature, removing one, or
+iterating on something that already exists, not just standing up something
+new from nothing. Taking one pass at a build with it doesn't mean the model
+gets set aside once real iteration starts; if anything, that's where it's
+meant to keep earning its keep.
+
+That sharpens the "layer underneath context engineering" point from the
+previous section: iterative prompt engineering isn't just a fallback for
+when a one-shot spec sheet falls short — it's arguably where agentic
+engineering has actually been heading all along, context engineering
+included. The goal was never to have an AI draft a spec sheet, one-shot the
+project from it, and be done. It's to work *with* the AI as a tool, prompt
+to prompt, each one clear enough on its own that neither side has to fill
+gaps with guesswork. If the real power is in the iteration rather than in
+getting lucky on the first pass, prompt engineering isn't secondary to
+context engineering — it's at least as important, since every round of that
+iteration is itself a prompt that needs the same clarity the first one did.
+
 ## The Framework
 
 Landed on three parts, each answering a different question a prompt otherwise
