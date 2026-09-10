@@ -19,6 +19,28 @@ being one? Not a template to fill out mechanically, but a short list of the few
 things that, if missing from a prompt, reliably cause rework — scope guessed
 wrong, a missing edge case, no way to tell if the result is actually right.
 
+## Why Prompt Engineering, Not More Context Engineering
+
+The spec-sheet workflow above is itself a form of context engineering — the AI
+does most of the structuring, turning an open conversation into the eventual
+build prompt. That's a genuinely useful pattern and isn't being replaced here.
+But it also hands the shaping work to the AI by default, which raises a real
+question as agentic engineering keeps maturing as an actual skill: if letting
+an AI generate its own spec becomes the default move, what's left as the
+*developer's* skill in the loop?
+
+The position this framework is testing: prompt engineering isn't obsolete just
+because context engineering now sits on top of it — it's the layer underneath
+it. Something still has to generate that context in the first place, and doing
+that well, especially *iteratively* (refining a prompt across attempts rather
+than accepting whatever the AI drafted on the first pass), is what keeps the
+power with the developer instead of delegating the framing itself away.
+Context engineering being more hands-off isn't a knock against it — it's just
+a different point on the same spectrum, and one that still needs a framework
+underneath it to generate context from. Intent/Shape/Proof is an attempt at
+naming that underlying skill directly, as something practiced on its own
+rather than always mediated through an AI-generated spec sheet.
+
 ## The Framework
 
 Landed on three parts, each answering a different question a prompt otherwise
